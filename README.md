@@ -484,12 +484,12 @@ All members contribute to project planning, technical discussions, problem-solvi
 |---|---|
 | main | Stable and approved project version |
 | develop | Integration and testing |
-| feature/frontend | Frontend development |
-| feature/backend | Backend development |
-| feature/ai | Artificial intelligence development |
-| feature/research | Research and collaborative development |
+| frontend | Frontend development |
+| backend | Backend development |
+| ai | Artificial intelligence development |
+| research | Research and collaborative development |
 
-Additional feature branches may be created when required.
+Additional task branches may be created when required.
 
 ### Main Branch Policy
 
@@ -506,7 +506,7 @@ The main branch is reserved for stable, reviewed, and tested project versions.
 ### Development Process
 
 1. Create or select a GitHub Issue.
-2. Create a feature branch from develop.
+2. Create the assigned work branch from develop.
 3. Implement the assigned functionality.
 4. Test the implementation locally.
 5. Commit changes using descriptive messages.
