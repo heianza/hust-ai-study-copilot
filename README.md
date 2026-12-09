@@ -483,7 +483,7 @@ All members contribute to project planning, technical discussions, problem-solvi
 | Branch | Purpose |
 |---|---|
 | main | Stable and approved project version |
-| develop | Integration and testing |
+| integration | Integration and testing |
 | frontend | Frontend development |
 | backend | Backend development |
 | ai | Artificial intelligence development |
@@ -506,15 +506,15 @@ The main branch is reserved for stable, reviewed, and tested project versions.
 ### Development Process
 
 1. Create or select a GitHub Issue.
-2. Create the assigned work branch from develop.
+2. Create the assigned work branch from integration.
 3. Implement the assigned functionality.
 4. Test the implementation locally.
 5. Commit changes using descriptive messages.
 6. Push the feature branch to GitHub.
-7. Open a Pull Request targeting develop.
+7. Open a Pull Request targeting integration.
 8. Review and test the changes.
 9. Resolve identified issues.
-10. Integrate approved changes into develop.
+10. Integrate approved changes into integration.
 11. Hussein reviews and integrates stable changes into main.
 
 ### Commit Convention
