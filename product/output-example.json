@@ -1,0 +1,27 @@
+{
+  "course_name": "Sample course",
+  "topics": [
+    {
+      "name": "Example topic",
+      "evidence": "A short excerpt showing where the topic appears.",
+      "source_name": "sample-paper-1.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which statement is supported by the supplied material?",
+      "options": [
+        { "id": "A", "text": "Example option A" },
+        { "id": "B", "text": "Example option B" },
+        { "id": "C", "text": "Example option C" },
+        { "id": "D", "text": "Example option D" }
+      ],
+      "correct_option_id": "B",
+      "explanation": "The source supports option B because ...",
+      "source_excerpt": "A short excerpt supporting the answer.",
+      "source_name": "sample-paper-1.pdf"
+    }
+  ],
+  "limitations": []
+}
